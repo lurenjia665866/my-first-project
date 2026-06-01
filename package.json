@@ -1,0 +1,10 @@
+{
+  "name": "enterprise-restructuring-platform",
+  "version": "1.0.0",
+  "description": "高新企业重组综合服务平台静态官网",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "build": "node scripts/build.js"
+  }
+}
